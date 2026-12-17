@@ -4,12 +4,12 @@ A small app to practise deploying: no AI, no key, no secrets.
 Run: streamlit run app.py
 """
 
-import csv
-import io
-from pathlib import Path
+# import csv
+# import io
+# from pathlib import Path
 
-import segno
-import streamlit as st
+# import segno
+# import streamlit as st
 
 CATEGORIES = ["Food", "Office", "Other", "Travel"]
 
